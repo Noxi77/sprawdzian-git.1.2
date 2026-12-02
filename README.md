@@ -1,0 +1,1 @@
+# sprawdzian-git.1.2
